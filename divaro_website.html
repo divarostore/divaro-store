@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="DIVARO — a visual edit of sneakers, clothing and everyday style.">
+<title>DIVARO — Wear Your Point of View</title>
+<style>
+:root{--ink:#171717;--muted:#777;--paper:#f7f6f2;--line:#deddd7;--accent:#c7a77a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.topbar{padding:13px 6vw;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+header{padding:22px 6vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(247,246,242,.94);backdrop-filter:blur(10px);z-index:5}
+.logo{font-size:28px;font-weight:800;letter-spacing:.18em}.nav{display:flex;gap:28px;font-size:11px;letter-spacing:.13em;text-transform:uppercase}.nav a:hover{color:#98754c}
+.hero{min-height:570px;padding:70px 8vw;display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;align-items:center}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(54px,8vw,112px);line-height:.9;letter-spacing:-.075em;margin:24px 0;font-weight:800}
+.hero p{max-width:390px;line-height:1.8;color:#626262;font-size:14px}
+.cta{display:inline-block;margin-top:22px;padding:15px 24px;background:var(--ink);color:white;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.hero-art{height:430px;position:relative;overflow:hidden;background:#dedbd3}
+.hero-art img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72)}
+.hero-stamp{position:absolute;bottom:22px;left:22px;background:var(--paper);padding:13px 16px;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+section{padding:80px 8vw;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}
+h2{font-size:clamp(32px,4vw,54px);letter-spacing:-.055em;margin:10px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:#e8e5de;min-height:320px;position:relative;overflow:hidden}
+.tile img{width:100%;height:320px;object-fit:cover;display:block;transition:transform .5s}.tile:hover img{transform:scale(1.04)}
+.tile-label{padding:17px 2px;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}.about p{font-size:15px;line-height:1.9;color:#666;max-width:520px}
+.note{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted)}
+footer{padding:35px 8vw;background:#171717;color:#eee;display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:700px){.topbar{font-size:9px}header{padding:18px 5vw}.logo{font-size:22px}.nav{gap:12px;font-size:9px}.hero{grid-template-columns:1fr;padding:55px 6vw;gap:30px}.hero-art{height:330px}section{padding:60px 6vw}.grid{grid-template-columns:1fr 1fr}.tile,.tile img{min-height:220px;height:220px}.about{grid-template-columns:1fr;gap:18px}footer{padding:28px 6vw;flex-direction:column;align-items:flex-start}}
+@media(max-width:420px){.nav{gap:8px}.nav a{font-size:8px}.grid{grid-template-columns:1fr}.tile,.tile img{height:280px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>Independent style concept</span><span>Est. 2026 · India</span></div>
+<header>
+  <a class="logo" href="#">DIVARO</a>
+  <nav class="nav"><a href="#collections">Collections</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <section class="hero" style="border:0">
+    <div>
+      <div class="eyebrow">Style is a point of view</div>
+      <h1>OWN<br>YOUR<br>EVERYDAY.</h1>
+      <p>A growing visual world of sneakers, clothing and considered everyday style. Discover the looks, find your mood, and make it yours.</p>
+      <a class="cta" href="#collections">Explore the edit</a>
+    </div>
+    <div class="hero-art">
+      <img src="https://images.unsplash.com/photo-1523398002811-999ca8DEC234?auto=format&fit=crop&w=1200&q=85" alt="Minimal streetwear clothing editorial">
+      <div class="hero-stamp">DIVARO — The style edit</div>
+    </div>
+  </section>
+  <section id="collections">
+    <div class="section-head"><div><div class="eyebrow">Discover your direction</div><h2>The Collections</h2></div><div class="note">01 / 03</div></div>
+    <div class="grid">
+      <a href="#contact"><div class="tile"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Statement sneaker"></div><div class="tile-label"><span>Sneakers</span><span>01</span></div></a>
+      <a href="#contact"><div class="tile"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Contemporary fashion outfit"></div><div class="tile-label"><span>Clothing</span><span>02</span></div></a>
+      <a href="#contact"><div class="tile"><img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=900&q=85" alt="Everyday lifestyle detail"></div><div class="tile-label"><span>Lifestyle</span><span>03</span></div></a>
+    </div>
+  </section>
+  <section id="about">
+    <div class="about">
+      <div><div class="eyebrow">A little about us</div><h2>Made for the<br>way you move.</h2></div>
+      <div><p>DIVARO is an independent brand concept built around personal style, good design and everyday confidence. This is the beginning of our story — a place to collect inspiration and shape what comes next.</p><div class="note">Less noise. More identity.</div></div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="eyebrow">Stay in the loop</div><h2>Something good<br>is taking shape.</h2>
+    <p style="color:#666;line-height:1.8;max-width:440px">Have a collaboration idea or want to follow the journey? Connect with DIVARO on Pinterest and Instagram.</p>
+    <a class="cta" href="https://www.pinterest.com/" target="_blank" rel="noopener">Find us on Pinterest</a>
+  </section>
+</main>
+<footer><span>© 2026 DIVARO</span><span>Wear your point of view.</span><span>India</span></footer>
+</body>
+</html>
